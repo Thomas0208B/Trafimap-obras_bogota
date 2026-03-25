@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --verde:       #1B6B47;
+  --verde-dark:  #0D4A2F;
+  --verde-light: #D1EAD9;
+  --naranja:     #D97706;
+  --rojo:        #C53030;
+  --fondo:       #F7F6F3;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #1C1C1A;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Marco del teléfono */
+.phone {
+  width: 390px;
+  height: 844px;
+  background: var(--fondo);
+  border-radius: 44px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow:
+    0 0 0 10px #111,
+    0 40px 100px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+/* Leaflet override */
+.leaflet-container { font-family: 'Inter', sans-serif !important; }
+.leaflet-popup-content-wrapper {
+  border-radius: 14px !important;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15) !important;
+}
